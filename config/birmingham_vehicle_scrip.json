@@ -1,0 +1,7 @@
+{
+  "package": "birmingham-vehicle-script-portable",
+  "target": "Birmingham Vehicle Simulator",
+  "version": "v2.4.9",
+  "arch": "x86_64",
+  "salt": "14ab24"
+}
