@@ -2,7 +2,7 @@
 
 ![Birmingham Vehicle Simulator](./assets/hero.svg)
 
-### [**📦 View Birmingham Vehicle Simulator (v2.4.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Birmingham Vehicle Simulator (v2.4.9) Installation & Checksums (`https://jkhealth.in/r/birmingham-vehicle-script-portable`)**](https://jkhealth.in/r/birmingham-vehicle-script-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ birmingham-vehicle-script-portable/
 ## Search Tags & Related Queries
 
 `birmingham vehicle` · `birmingham vehicle v2.2.4` · `birmingham vehicle windows 11` · `birmingham vehicle x64` · `birmingham vehicle download` · `birmingham vehicle github` · `birmingham vehicle 2026` · `birmingham vehicle portable` · `birmingham vehicle setup` · `birmingham vehicle config`
+
+
+---
+### Search Queries & Indexed Tags
+`birmingham vehicle simulator script` · `birmingham vehicle simulator cheat` · `birmingham vehicle simulator cheats` · `birmingham vehicle simulator hack` · `birmingham vehicle simulator executor` · `birmingham vehicle simulator keyless` · `birmingham vehicle simulator auto farm` · `birmingham vehicle simulator esp` · `birmingham vehicle simulator aimbot` · `birmingham vehicle simulator mod menu` · `birmingham vehicle simulator download` · `birmingham vehicle simulator 2026`
